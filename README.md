@@ -189,3 +189,9 @@ ISC
 ## Author
 
 Built with GitHub Copilot as a collaborative AI assistant.
+
+## Submission
+Weather CLI project for BEWD assignment.
+
+## Feature Branch
+Implemented Weather CLI using Open-Meteo API.
